@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/* ====== MÀU THƯƠNG HIỆU (sửa ở đây để đổi màu toàn bộ app) ====== */
+:root {
+  --brand: #1E3A5F;        /* màu chính: thanh menu, nút, tiêu đề */
+  --brand-dark: #142842;   /* màu chính đậm hơn */
+  --accent: #D99A1E;       /* màu nhấn: nút phụ, điểm nổi bật */
+  --accent-dark: #9E6C0C;  /* màu nhấn đậm hơn */
+  --cream: #F6F2EA;        /* nền app */
+  --cream-light: #FBF9F4;  /* nền thẻ, khung */
+}
+
+@theme {
+  --color-borgo-green: var(--brand);
+  --color-borgo-cream: var(--cream);
+  --color-borgo-gold: var(--accent);
+  --color-borgo-text: #2E2A26;
+}
+
+@layer base {
+  body {
+    @apply text-borgo-text bg-borgo-cream;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+.print-area {
+  display: none;
+}
+
+/* Hide the main UI when printing, only show print content */
+@media print {
+  body {
+    background: white;
+    margin: 0;
+    padding: 0;
+  }
+  
+  #root {
+    display: none !important;
+  }
+  
+  .print-area {
+    display: block !important;
+  }
+  
+  .break-after-page {
+    break-after: page;
+    page-break-after: always;
+  }
+}
