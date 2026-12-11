@@ -1,10 +1,10 @@
 {
-  "projectId": "",
-  "appId": "",
-  "apiKey": "",
-  "authDomain": "",
+  "projectId": "posroam",
+  "appId": "1:984143126999:web:58475060ca0bf22ac4eb92",
+  "apiKey": "AIzaSyBlEjvaDy6Cg002ljl1fHzhWnH2lXKepBU",
+  "authDomain": "posroam.firebaseapp.com",
   "firestoreDatabaseId": "(default)",
-  "storageBucket": "",
-  "messagingSenderId": "",
-  "measurementId": ""
+  "storageBucket": "posroam.firebasestorage.app",
+  "messagingSenderId": "984143126999",
+  "measurementId": "G-KYJGK361B9"
 }

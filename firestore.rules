@@ -10,8 +10,8 @@ service cloud.firestore {
       return request.auth != null
         && request.auth.token.email_verified == true
         && request.auth.token.email.lower() in [
-          'chuquan@gmail.com',
-          'nhanvien1@gmail.com'
+          'natsuh538@gmail.com'
+          // thêm Gmail chủ quán / nhân viên ở đây
         ];
     }
 
